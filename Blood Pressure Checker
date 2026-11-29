@@ -1,0 +1,25 @@
+
+#include <stdio.h>
+
+int main() {
+    int sys, dia;
+
+    printf("Enter Systolic BP: ");
+    scanf("%d", &sys);
+
+    printf("Enter Diastolic BP: ");
+    scanf("%d", &dia);
+
+    printf("Blood Pressure: %d/%d\n", sys, dia);
+
+    if (sys < 90 || dia < 60)
+        printf("Low BP");
+    else if (sys < 120 && dia < 80)
+        printf("Normal BP");
+    else if (sys < 130 && dia < 80)
+        printf("Elevated BP");
+    else
+        printf("High BP");
+
+    return 0;
+}
